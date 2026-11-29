@@ -1,30 +1,23 @@
 # ECG Electrode Placement
 
-This section documents how the ECG electrodes are positioned on the subject for the project demonstration.
+This section contains the three photographs documenting the electrode placement used for the ECG project.
 
-## Purpose
+## Photo 1 — Electrode placement on the subject
 
-The AD8232 module uses three electrode connections to acquire a single-lead ECG signal. Correct placement and secure skin contact help produce a clearer waveform and reduce motion artefacts.
+![Electrode placement photograph 1](body%20placing.jpeg)
 
-## Electrode placement
+## Photo 2 — Electrode placement reference
 
-Use the electrode labels and placement specified by the AD8232 module documentation and the exact configuration used in this project. For a common three-electrode setup, the leads are labelled RA (right arm), LA (left arm), and RL (right leg/reference). Do not assume wire colours are universal; check the labels on your cable or module.
+![Electrode placement photograph 2](placing%20ref%201.png)
 
-## Photo evidence
+## Photo 3 — Electrode placement reference
 
-Add the actual photographs of your electrode positions in this folder. Suggested filenames:
+![Electrode placement photograph 3](placing%20ref%202.png)
 
-- `electrode-placement-overview.jpg`
-- `electrode-ra.jpg`
-- `electrode-la.jpg`
-- `electrode-rl.jpg`
+## About the setup
 
-Replace these suggestions with the filenames of the images you upload. Do not use illustrative images as proof of your own setup.
+The AD8232 is a single-lead ECG front-end that uses three electrode connections, commonly labelled RA (right arm), LA (left arm), and RL (right leg/reference). Follow the labels on the actual cable/module and the placement used in the photographs; wire colours are not universal.
 
-## Notes
+For a clear signal, attach electrodes to clean, dry skin, ensure secure contact, and keep the subject still during recording to reduce movement artefacts.
 
-- Clean and dry the skin before attaching the electrodes.
-- Make sure each electrode is firmly attached and the lead wires are not pulling on it.
-- Keep the subject still during signal capture to reduce motion artefacts.
-- This is an educational project demonstration, not a medical diagnostic device. Do not use it to make medical decisions.
-
+**Note:** This is an educational prototype, not a medical diagnostic device. Its readings must not be used for medical decisions.
