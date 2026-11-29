@@ -200,7 +200,7 @@ python -m pip install numpy scipy pyserial pyqtgraph PyQt5
 To launch the dashboard with simulated ECG data (without a connected sensor), run:
 
 ```bash
-python ecg_monitor.py --simulate
+python software/ECG_Monitor.py --simulate
 ```
 
 ### 4. Run with the Arduino
@@ -208,7 +208,7 @@ python ecg_monitor.py --simulate
 Replace `COM3` with the serial port assigned to your Arduino:
 
 ```bash
-python ecg_monitor.py --port COM3
+python software/ECG_Monitor.py --port COM3
 ```
 
 On systems that do not use Windows COM ports, provide the appropriate serial device name.
