@@ -15,14 +15,14 @@ Architecture
                      PyQtGraph sweep render (black canvas, neon trace,
                      erasing wiper bar, 70/30 clinical dashboard)
 
-Serial protocol (from ecg_monitor.ino, 115200 baud, ~200 Hz)
+Serial protocol (from ECG_Arduino_IDE.ino, 115200 baud, ~200 Hz)
     raw,leadsOff,beat,bpm    e.g.  "531,0,1,72"
 
 Usage
     pip install pyqtgraph PyQt5 pyserial scipy numpy
-    python ecg_monitor.py --port COM3            # Windows
-    python ecg_monitor.py --port /dev/ttyUSB0    # Linux / macOS
-    python ecg_monitor.py --simulate             # no hardware, synthetic ECG
+    python software/ECG_Monitor.py --port COM3            # Windows
+    python software/ECG_Monitor.py --port /dev/ttyUSB0    # Linux / macOS
+    python software/ECG_Monitor.py --simulate             # no hardware, synthetic ECG
 """
 
 import sys
@@ -249,6 +249,7 @@ class MonitorWindow(QtWidgets.QWidget):
         self.leads_off = False
         self.hw_bpm = 0
         self.total = 0
+        self.sample_index = 0
         self.beat_icon_until = 0.0
         self.t0 = time.perf_counter()
 
@@ -374,10 +375,13 @@ class MonitorWindow(QtWidgets.QWidget):
             y = self.filt.process(x)
 
             # 3) peak detection + write into sweep buffer
-            now = time.perf_counter()
             for s in y:
-                if self.det.update(s, now):
-                    self.beat_icon_until = now + 0.12
+                # Samples in a drained batch were acquired at different times.
+                # Advance the detector clock once per sample, not once per GUI tick.
+                sample_time = self.sample_index / FS
+                self.sample_index += 1
+                if self.det.update(s, sample_time):
+                    self.beat_icon_until = time.perf_counter() + 0.12
                 # auto-gain: track a slowly-decaying peak and scale to fill screen
                 a = abs(s)
                 if a > self.env_peak:
