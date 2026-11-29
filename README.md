@@ -34,7 +34,7 @@ The system is organized into two main parts:
 <table>
   <tr>
     <td width="180">
-      <img src="docs/images/Arduino%20uno%20R3.png" width="160">
+      <img src="docs/images/Arduino%20uno%20R3.png.png" width="160">
     </td>
     <td>
       <b>1. Arduino Uno R3</b><br>
@@ -44,7 +44,7 @@ The system is organized into two main parts:
 
   <tr>
     <td>
-      <img src="docs/images/AD8238%20Heart%20Mnitor.png" width="160">
+      <img src="docs/images/AD8238%20Heart%20Mnitor.png.png" width="160">
     </td>
     <td>
       <b>2. AD8232 ECG Sensor Module</b><br>
