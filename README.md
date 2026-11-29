@@ -29,16 +29,82 @@ The system is organized into two main parts:
 
 ## Hardware Requirements
 
-| Component | Purpose |
-|---|---|
-| Arduino Uno or compatible Nano | Reads the sensor output and streams samples to the computer |
-| AD8232 single-lead ECG module | Analog front-end for ECG signal acquisition |
-| ECG electrodes and lead wires | Connect the sensor to the measurement points |
-| LED | Visual status indication, if used by the firmware |
-| Buzzer | Audible beat or alert indication, if used by the firmware |
-| 220 Ω resistors (3) | Current limiting for indicator LEDs, as required by the circuit |
-| Breadboard and jumper wires | Prototyping the circuit connections |
-| USB cable | Arduino connection, serial data transfer, and power |
+
+<table>
+  <tr>
+    <td width="180">
+      <img src="docs/images/arduino-uno.jpg" width="160">
+    </td>
+    <td>
+      <b>1. Arduino Uno / Nano</b><br>
+      Reads the ECG sensor output and sends the sampled data to the computer through USB serial communication.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="docs/images/ad8232.jpg" width="160">
+    </td>
+    <td>
+      <b>2. AD8232 ECG Sensor Module</b><br>
+      An analog front-end module used to acquire single-lead ECG signals.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="docs/images/electrodes.jpg" width="160">
+    </td>
+    <td>
+      <b>3. ECG Electrodes and Lead Wires</b><br>
+      Connect the ECG sensor to the measurement points for signal acquisition.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="docs/images/led.jpg" width="160">
+    </td>
+    <td>
+      <b>4. LED</b><br>
+      Provides visual status indication, if used by the firmware.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="docs/images/buzzer.jpg" width="160">
+    </td>
+    <td>
+      <b>5. Buzzer</b><br>
+      Provides audible beat or alert indication, if used by the firmware.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="docs/images/resistors.jpg" width="160">
+    </td>
+    <td>
+      <b>6. 220 Ω Resistors</b><br>
+      Used for current limiting in the indicator LED circuit, as required.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="docs/images/breadboard.jpg" width="160">
+    </td>
+    <td>
+      <b>7. Breadboard and Jumper Wires</b><br>
+      Used to build the prototype circuit and establish electrical connections.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="docs/images/usb-cable.jpg" width="160">
+    </td>
+    <td>
+      <b>8. USB Cable</b><br>
+      Connects the Arduino to the computer for power and serial data transfer.
+    </td>
+  </tr>
+</table>
+
 
 ## Software Requirements
 
