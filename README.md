@@ -30,6 +30,7 @@ The system is organized into two main parts:
 ## Hardware Requirements
 
 
+
 <table>
   <tr>
     <td width="180">
@@ -40,6 +41,7 @@ The system is organized into two main parts:
       Reads the ECG sensor output and sends the sampled data to the computer through USB serial communication.
     </td>
   </tr>
+
   <tr>
     <td>
       <img src="docs/images/ad8232.jpg" width="160">
@@ -49,6 +51,7 @@ The system is organized into two main parts:
       An analog front-end module used to acquire single-lead ECG signals.
     </td>
   </tr>
+
   <tr>
     <td>
       <img src="docs/images/electrodes.jpg" width="160">
@@ -58,48 +61,63 @@ The system is organized into two main parts:
       Connect the ECG sensor to the measurement points for signal acquisition.
     </td>
   </tr>
+
   <tr>
     <td>
       <img src="docs/images/led.jpg" width="160">
     </td>
     <td>
       <b>4. LED</b><br>
-      Provides visual status indication, if used by the firmware.
+      Provides visual status indication for the system.
     </td>
   </tr>
+
   <tr>
     <td>
       <img src="docs/images/buzzer.jpg" width="160">
     </td>
     <td>
       <b>5. Buzzer</b><br>
-      Provides audible beat or alert indication, if used by the firmware.
+      Provides audible heartbeat or alert indication.
     </td>
   </tr>
+
   <tr>
     <td>
       <img src="docs/images/resistors.jpg" width="160">
     </td>
     <td>
       <b>6. 220 Ω Resistors</b><br>
-      Used for current limiting in the indicator LED circuit, as required.
+      Used for current limiting in the indicator LED circuit.
     </td>
   </tr>
+
   <tr>
     <td>
       <img src="docs/images/breadboard.jpg" width="160">
     </td>
     <td>
-      <b>7. Breadboard and Jumper Wires</b><br>
-      Used to build the prototype circuit and establish electrical connections.
+      <b>7. Breadboard</b><br>
+      Used to assemble and test the ECG circuit without permanent soldering.
     </td>
   </tr>
+
+  <tr>
+    <td>
+      <img src="docs/images/jumper-wires.jpg" width="160">
+    </td>
+    <td>
+      <b>8. Jumper Wires</b><br>
+      Used to establish electrical connections between the Arduino, ECG sensor, and other circuit components.
+    </td>
+  </tr>
+
   <tr>
     <td>
       <img src="docs/images/usb-cable.jpg" width="160">
     </td>
     <td>
-      <b>8. USB Cable</b><br>
+      <b>9. USB Cable</b><br>
       Connects the Arduino to the computer for power and serial data transfer.
     </td>
   </tr>
