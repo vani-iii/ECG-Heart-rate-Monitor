@@ -34,17 +34,17 @@ The system is organized into two main parts:
 <table>
   <tr>
     <td width="180">
-      <img src="docs/images/arduino-uno.jpg" width="160">
+      <img src="docs/images/Arduino%20uno%20R3.png" width="160">
     </td>
     <td>
-      <b>1. Arduino Uno / Nano</b><br>
-      Reads the ECG sensor output and sends the sampled data to the computer through USB serial communication.
+      <b>1. Arduino Uno R3</b><br>
+      Reads the ECG sensor output and sends sampled data to the computer through USB serial communication.
     </td>
   </tr>
 
   <tr>
     <td>
-      <img src="docs/images/ad8232.jpg" width="160">
+      <img src="docs/images/AD8238%20Heart%20Mnitor.png" width="160">
     </td>
     <td>
       <b>2. AD8232 ECG Sensor Module</b><br>
@@ -54,7 +54,7 @@ The system is organized into two main parts:
 
   <tr>
     <td>
-      <img src="docs/images/electrodes.jpg" width="160">
+      <img src="docs/images/ECG%20electrodes.png" width="160">
     </td>
     <td>
       <b>3. ECG Electrodes and Lead Wires</b><br>
@@ -64,7 +64,7 @@ The system is organized into two main parts:
 
   <tr>
     <td>
-      <img src="docs/images/led.jpg" width="160">
+      <img src="docs/images/led%27s.jpg" width="160">
     </td>
     <td>
       <b>4. LED</b><br>
@@ -84,7 +84,7 @@ The system is organized into two main parts:
 
   <tr>
     <td>
-      <img src="docs/images/resistors.jpg" width="160">
+      <img src="docs/images/220-ohm-resistor-550x550.png" width="160">
     </td>
     <td>
       <b>6. 220 Ω Resistors</b><br>
@@ -104,7 +104,7 @@ The system is organized into two main parts:
 
   <tr>
     <td>
-      <img src="docs/images/jumper-wires.jpg" width="160">
+      <img src="docs/images/jumperwires.jpg" width="160">
     </td>
     <td>
       <b>8. Jumper Wires</b><br>
@@ -114,7 +114,7 @@ The system is organized into two main parts:
 
   <tr>
     <td>
-      <img src="docs/images/usb-cable.jpg" width="160">
+      <img src="docs/images/USB%20cable.jpg" width="160">
     </td>
     <td>
       <b>9. USB Cable</b><br>
